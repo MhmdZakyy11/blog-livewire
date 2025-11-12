@@ -51,36 +51,24 @@
                 <div class="relative z-10 space-y-6 max-w-lg">
                     <div class="space-y-2">
                         <div class="inline-block px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full text-sm font-semibold">
-                            ✨ Start Your Journey
                         </div>
                     </div>
                     <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
-                        Welcome to the Future of <span class="text-yellow-300">Blogging</span>
+                        Wujudkan Ide Kreatifmu dalam <span class="text-yellow-300">DevJournal</span>
                     </h1>
                     <p class="text-xl text-white/90 leading-relaxed">
-                        Create, share, and discover amazing content with a vibrant community of writers and readers.
+                        Tulis, berbagi, dan jelajahi ribuan cerita menarik dari komunitas penulis dan pembaca di seluruh Indonesia.
                     </p>
                     <div class="flex items-center space-x-8 pt-4">
-                        <div>
-                            <div class="text-3xl font-bold">10K+</div>
-                            <div class="text-sm text-white/70">Active Users</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-bold">50K+</div>
-                            <div class="text-sm text-white/70">Articles</div>
-                        </div>
-                        <div>
-                            <div class="text-3xl font-bold">4.9★</div>
-                            <div class="text-sm text-white/70">Rating</div>
-                        </div>
+                       
                     </div>
                 </div>
                 
                 <div class="relative z-10 flex items-center justify-between text-sm text-white/70">
-                    <div>© {{ date('Y') }} DevJournal. All rights reserved.</div>
+                    <div>© {{ date('Y') }} DevJournal. Semua hak dilindungi.</div>
                     <div class="flex items-center space-x-4">
-                        <a href="#" class="hover:text-white transition-colors">Privacy</a>
-                        <a href="#" class="hover:text-white transition-colors">Terms</a>
+                        <a href="#" class="hover:text-white transition-colors">Privasi</a>
+                        <a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a>
                     </div>
                 </div>
             </div>

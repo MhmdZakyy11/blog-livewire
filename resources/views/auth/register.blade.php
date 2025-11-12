@@ -3,12 +3,12 @@
         <!-- Header -->
         <div class="text-center space-y-3">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900">
-                Create Your Account
+               Buat Akun DevJournalmu
             </h2>
             <p class="text-sm text-gray-600">
-                Already have an account?
+                Sudah punya akun?
                 <a href="{{ route('login') }}" class="font-semibold text-indigo-600 hover:text-indigo-500 transition-colors">
-                    Sign in
+                    Masuk
                 </a>
             </p>
         </div>

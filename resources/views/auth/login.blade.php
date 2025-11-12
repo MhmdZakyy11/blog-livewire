@@ -3,12 +3,12 @@
         <!-- Header -->
         <div class="text-center space-y-3">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900">
-                Welcome Back!
+                Selamat Datang Di DevJournal
             </h2>
             <p class="text-sm text-gray-600">
-                Don't have an account?
+                Belum punya akun?
                 <a href="{{ route('register') }}" class="font-semibold text-indigo-600 hover:text-indigo-500 transition-colors">
-                    Sign up for free
+                    Klik disini untuk daftar
                 </a>
             </p>
         </div>
@@ -51,7 +51,7 @@
                     </div>
                     <input id="password" name="password" type="password" autocomplete="current-password" required
                         class="block w-full pl-10 pr-3 py-3 border-2 border-gray-200 rounded-xl text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 transition-all sm:text-sm"
-                        placeholder="Enter your password">
+                        placeholder="Masukan password">
                 </div>
                 <x-input-error :messages="$errors->get('password')" class="mt-2" />
             </div>
